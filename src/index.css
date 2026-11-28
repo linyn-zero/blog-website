@@ -89,10 +89,10 @@ aside.sidebar {
 
 .identity h1 {
   font-family: var(--font-name-zh);
-  font-size: 1.7rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  line-height: 1.25;
+  font-size: 1.9rem;
+  font-weight: 1000;
+  letter-spacing: 0.05em;
+  line-height: 3.25;
   margin: 0;
   text-align: center;
 }
@@ -103,19 +103,22 @@ aside.sidebar {
   font-weight: 500;
   font-style: italic;
   color: color-mix(in srgb, var(--ink) 85%, transparent);
-  margin-top: 0.2rem;
+  margin-top: -1rem;
   letter-spacing: 0.04em;
   text-align: center;
 }
 
 .identity .affiliation {
   font-family: var(--font-body);
-  font-size: 0.88rem;
+  font-size: 0.85rem;
   font-weight: 500;
+  font-style: italic;
   color: color-mix(in srgb, var(--ink) 55%, transparent);
-  margin-top: 0.55rem;
+  width: 250px;
+  max-width: 100%;
+  margin: 2rem auto 0;
   letter-spacing: 0.01em;
-  line-height: 1.45;
+  line-height: 1.65;
   text-align: left;
 }
 
@@ -128,10 +131,18 @@ aside.sidebar {
   display: flex;
   flex-direction: column;
   gap: 0.65rem;
-  font-size: 0.95rem;
+  width: 250px;
+  max-width: 100%;
+  margin: auto auto 0;
+  font-style: italic;
+  font-family: var(--font-nav);
+  letter-spacing: 0.04em;
+  /* font-size: 1.1rem; */
 }
 
 .nav-links a {
+  font-weight: 550;
+  letter-spacing: 0.015em;
   color: var(--ink);
   text-decoration: none;
   padding: 0.35rem 0;
@@ -150,9 +161,8 @@ aside.sidebar {
 
 .nav-links .label {
   display: block;
-  font-family: var(--font-name-en);
-  font-size: 0.92rem;
-  font-weight: 500;
+  font-size: 0.82rem;
+  font-weight: 400;
   font-style: italic;
   letter-spacing: 0.04em;
   color: color-mix(in srgb, var(--ink) 50%, transparent);

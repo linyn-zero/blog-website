@@ -7,4 +7,10 @@ import { defineConfig } from 'vite'
 export default defineConfig({
   plugins: [react()],
   base: './',
+  server: {
+    // Windows 上默认常只绑 [::1]，127.0.0.1 会连不上
+    host: '127.0.0.1',
+    port: 5173,
+    strictPort: true,
+  },
 })

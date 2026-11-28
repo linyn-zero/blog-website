@@ -24,9 +24,9 @@ export const toys: Toy[] = [
     title: '资产增长模型',
     slug: '复利是世界上第八大奇迹',
     description: '了解你的资产复利趋势，看看你距离利息超过收入还要多久。FIRE人生，启动！',
+    href: 'http://compoundinterest.linyn.xin',
     badges: ['HTML', 'CSS', 'JavaScript'],
     swatch: 'green',
-    soon: true,
   },
   {
     id: 'colorreverse',

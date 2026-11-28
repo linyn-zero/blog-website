@@ -9,6 +9,7 @@
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --font-display: Fraunces, Georgia, serif;
   --font-body: 'Source Sans 3', system-ui, sans-serif;
-  --font-name-zh: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --font-name-zh: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
   --font-name-en: 'Cormorant Garamond', 'Times New Roman', Georgia, serif;
+  --font-nav: 'Libre Baskerville', 'Times New Roman', Georgia, serif;
 }
