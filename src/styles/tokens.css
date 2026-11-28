@@ -1,0 +1,14 @@
+:root {
+  --bg-paper: #f7f1d7;
+  --ink: #2a3340;
+  --accent-blue: #7eb6d9;
+  --accent-green: #8fbf9f;
+  --surface: #fff9e8;
+  --line: #e4d9b5;
+  --sidebar-w: 25%;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --font-display: Fraunces, Georgia, serif;
+  --font-body: 'Source Sans 3', system-ui, sans-serif;
+  --font-name-zh: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --font-name-en: 'Cormorant Garamond', 'Times New Roman', Georgia, serif;
+}
