@@ -1,4 +1,5 @@
 import { toys, type Toy } from '../data/toys'
+import { track } from '../lib/analytics'
 
 function ToyCard({ toy }: { toy: Toy }) {
   const body = (
@@ -34,6 +35,7 @@ function ToyCard({ toy }: { toy: Toy }) {
       href={toy.href}
       target="_blank"
       rel="noopener noreferrer"
+      onClick={() => track('toy_click', { id: toy.id, title: toy.title })}
     >
       {body}
     </a>
