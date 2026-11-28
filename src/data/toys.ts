@@ -36,7 +36,7 @@ export const toys: Toy[] = [
   },
   {
     id: 'snipfloat',
-    title: '悬浮截图 Snip Float',
+    title: '悬浮截图',
     slug: '截图插件 · 快捷阅图 · 开机自启',
     description: 'Win+Shift+S 截图后弹出缩略图，点击图片则展开大图，保持悬浮，方便各种对照需求，不再频繁切窗口',
     href: 'https://github.com/linyn-zero/SnipFloat',
