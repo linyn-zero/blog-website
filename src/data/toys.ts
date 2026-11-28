@@ -4,7 +4,7 @@ export type Toy = {
   slug: string
   description: string
   href?: string
-  badge?: string
+  badges?: string[]
   swatch: 'blue' | 'green'
   soon?: boolean
 }
@@ -15,7 +15,8 @@ export const toys: Toy[] = [
     title: '月度收支账',
     slug: '月度现金流 · 无需联网 · 无需登录',
     description: '让每月现金流一目了然，掌握你的经济秩序感',
-    href: 'https://linyn-zero.github.io/monthledger/',
+    href: 'http://monthledger.linyn.xin/',
+    badges: ['React', 'TypeScript', 'Vite'],
     swatch: 'green',
   },
   {
@@ -23,6 +24,7 @@ export const toys: Toy[] = [
     title: '资产增长模型',
     slug: '复利是世界上第八大奇迹',
     description: '了解你的资产复利趋势，看看你距离利息超过收入还要多久。FIRE人生，启动！',
+    badges: ['HTML', 'CSS', 'JavaScript'],
     swatch: 'green',
     soon: true,
   },
@@ -32,6 +34,7 @@ export const toys: Toy[] = [
     slug: '软件去蓝光 · 超越物理亮度限制',
     description: '轻轻暖暖滤镜，长时用眼好伙伴',
     href: 'https://github.com/linyn-zero/ColorReverse',
+    badges: ['C#', '.NET 8', 'WinForms'],
     swatch: 'blue',
   },
   {
@@ -40,7 +43,7 @@ export const toys: Toy[] = [
     slug: '截图插件 · 快捷阅图 · 开机自启',
     description: 'Win+Shift+S 截图后弹出缩略图，点击图片则展开大图，保持悬浮，方便各种对照需求，不再频繁切窗口',
     href: 'https://github.com/linyn-zero/SnipFloat',
-    badge: 'Win10-native',
+    badges: ['CMake', 'Win32'],
     swatch: 'blue',
   },
   {
@@ -49,8 +52,7 @@ export const toys: Toy[] = [
     slug: '光传输 · 多端适配',
     description: '文本文件传输费劲？试试转二维码视频，光学传文件，仅需一个 html 文件，多端适配',
     href: 'https://github.com/Kaklaber/Phos',
-    badge: '基于 Phos',
+    badges: ['HTML', 'JavaScript', '基于 Phos'],
     swatch: 'blue',
   },
-
 ]

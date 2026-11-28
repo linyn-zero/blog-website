@@ -7,7 +7,15 @@ function ToyCard({ toy }: { toy: Toy }) {
       <h3>{toy.title}</h3>
       <span className="slug">{toy.slug}</span>
       <p>{toy.description}</p>
-      {toy.badge ? <span className="badge">{toy.badge}</span> : null}
+      {toy.badges?.length ? (
+        <div className="badge-row">
+          {toy.badges.map((label) => (
+            <span key={label} className="badge">
+              {label}
+            </span>
+          ))}
+        </div>
+      ) : null}
       {toy.soon ? <span className="cta-muted">即将上线</span> : null}
     </>
   )
