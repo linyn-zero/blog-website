@@ -5,7 +5,6 @@ export function ProjectList() {
     <section aria-labelledby="projects-title">
       <header className="section-head">
         <h2 id="projects-title">项目经历</h2>
-        <p>正式课题与协作项目（示例占位，可复制结构扩充）。</p>
       </header>
       {projects.map((project) => (
         <article key={project.id} className="case-card">

@@ -4,34 +4,36 @@
   padding: 0;
 }
 
+html,
+body,
+#root {
+  height: 100%;
+}
+
 body {
   font-family: var(--font-body);
   font-size: 1rem;
   line-height: 1.6;
   color: var(--ink);
   background: var(--bg-paper);
-  min-height: 100vh;
-}
-
-#root {
-  min-height: 100vh;
+  overflow: hidden;
 }
 
 .shell {
   display: flex;
-  min-height: 100vh;
+  height: 100%;
+  min-height: 100%;
   opacity: 0;
+  /* opacity-only: transform on .shell would break position:fixed sidebar */
   animation: page-in 0.7s var(--ease-out) forwards;
 }
 
 @keyframes page-in {
   from {
     opacity: 0;
-    transform: translateY(8px);
   }
   to {
     opacity: 1;
-    transform: translateY(0);
   }
 }
 
@@ -160,7 +162,9 @@ aside.sidebar {
 main.content {
   margin-left: var(--sidebar-w);
   width: calc(100% - var(--sidebar-w));
+  height: 100%;
   padding: 2.5rem 2.75rem 4rem;
+  overflow-x: hidden;
   overflow-y: auto;
 }
 
@@ -325,8 +329,14 @@ section {
 }
 
 @media (max-width: 959px) {
+  body {
+    overflow: auto;
+  }
+
   .shell {
     flex-direction: column;
+    height: auto;
+    min-height: 100%;
   }
 
   .mobile-bar {
@@ -410,7 +420,9 @@ section {
   main.content {
     margin-left: 0;
     width: 100%;
+    height: auto;
     padding: 1.5rem 1.15rem 3rem;
+    overflow: visible;
   }
 
   .hero-toybox {

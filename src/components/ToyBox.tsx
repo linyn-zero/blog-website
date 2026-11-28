@@ -37,9 +37,6 @@ export function ToyBox() {
     <section className="hero-toybox" aria-labelledby="toybox-title">
       <header className="section-head">
         <h2 id="toybox-title">玩具宝箱</h2>
-        <p>
-          亲手做的小玩意儿：尽量留在本机、少打扰工作流。点卡片可前往项目或演示（若有）。
-        </p>
       </header>
       <div className="toy-grid">
         {toys.map((toy) => (
