@@ -47,9 +47,17 @@ export function Sidebar({ mobileOpen, onToggleMobile }: SidebarProps) {
           <h1>{profile.nameZh}</h1>
           <p className="name-en">{profile.nameEn}</p>
           <p className="affiliation">
-            {profile.affiliation.map((line) => (
-              <span key={line}>{line}</span>
-            ))}
+            {profile.affiliation.map((line, index) =>
+              line.trim() === '' ? (
+                <span
+                  key={`gap-${index}`}
+                  className="affiliation-gap"
+                  aria-hidden="true"
+                />
+              ) : (
+                <span key={line}>{line}</span>
+              ),
+            )}
           </p>
         </div>
         <ul className="nav-links">

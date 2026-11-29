@@ -8,7 +8,7 @@ export const profile = {
     'School of CSE',
     'Sun Yat-Sen University',
     '',
-    'B.Eng. at CSE, SYSU'
+    'B.Eng. at CSE, SYSU',
   ],
   links: [
     {
