@@ -23,16 +23,21 @@ npm run preview
 
 ## 访问统计（Umami Cloud）
 
-生产构建会注入 [Umami](https://umami.is) 脚本（Hobby 单站）：`src/lib/analytics.ts`。本地 `npm run dev` 不采集；`npm run build && npm run preview` 会采集。
+[Umami](https://umami.is) 脚本写在 `index.html`（Hobby 单站）。`data-domains` 限制只统计 `linyn.xin` 与工具子域，本地 `localhost` 不会入库。
 
-- 主站：自动 PV；玩具卡片点击记事件 `toy_click`（属性 `id` / `title`）
-- 子域（`monthledger.linyn.xin` 等）共用同一 website-id，在页面 `<head>` 加入：
+- 主站：自动 PV；玩具卡片点击记事件 `toy_click`（`src/lib/analytics.ts`）
+- 子域共用同一 website-id，在 `<head>` 加入：
 
 ```html
-<script defer src="https://cloud.umami.is/script.js" data-website-id="16a5d7e1-69e3-409d-a203-a5cf2bfd3569"></script>
+<script
+  defer
+  src="https://cloud.umami.is/script.js"
+  data-website-id="16a5d7e1-69e3-409d-a203-a5cf2bfd3569"
+  data-domains="linyn.xin,monthledger.linyn.xin,compoundinterest.linyn.xin"
+></script>
 ```
 
-看板里用 hostname / path 区分站点。可选环境变量：`VITE_UMAMI_WEBSITE_ID`、`VITE_UMAMI_SCRIPT_URL`。
+若 Realtime 一直为 0：无痕窗口关掉广告拦截后打开主站，DevTools → Network 看 `script.js` 与 `gateway.umami.is/api/send` 是否 200。
 
 视觉定稿参考：`docs/design-preview/preview-toybox.html`
 

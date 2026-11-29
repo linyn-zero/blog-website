@@ -4,9 +4,11 @@ export const profile = {
   avatarSrc: `${import.meta.env.BASE_URL}avatar.jpg`,
   avatarAlt: '黄鑫 头像',
   affiliation: [
-    'Student of M.Eng · 2nd Year',
+    'M.Eng student · 2nd Year',
     'School of CSE',
     'Sun Yat-Sen University',
+    '',
+    'B.Eng. at CSE, SYSU'
   ],
   links: [
     {
