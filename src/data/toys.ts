@@ -51,7 +51,7 @@ export const toys: Toy[] = [
     title: '文本转二维码',
     slug: '光传输 · 多端适配',
     description: '文本文件传输费劲？试试转二维码视频，光学传文件，仅需一个 html 文件，多端适配',
-    href: 'https://github.com/Kaklaber/Phos',
+    href: 'https://txt2qr.linyn.xin',
     badges: ['HTML', 'JavaScript', '基于 Phos'],
     swatch: 'blue',
   },
