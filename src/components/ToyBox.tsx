@@ -17,13 +17,13 @@ function ToyCard({ toy }: { toy: Toy }) {
           ))}
         </div>
       ) : null}
-      {toy.soon ? <span className="cta-muted">即将上线</span> : null}
+      {toy.soon ? <span className="cta-muted">Coming soon</span> : null}
     </>
   )
 
   if (toy.soon || !toy.href) {
     return (
-      <article className="toy-card is-soon" aria-label={`${toy.title}（即将上线）`}>
+      <article className="toy-card is-soon" aria-label={`${toy.title} (coming soon)`}>
         {body}
       </article>
     )
@@ -46,7 +46,7 @@ export function ToyBox() {
   return (
     <section className="hero-toybox" aria-labelledby="toybox-title">
       <header className="section-head">
-        <h2 id="toybox-title">玩具宝箱</h2>
+        <h2 id="toybox-title">Toy Box</h2>
       </header>
       <div className="toy-grid">
         {toys.map((toy) => (

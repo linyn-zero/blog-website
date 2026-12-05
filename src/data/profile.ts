@@ -1,8 +1,7 @@
 export const profile = {
-  nameZh: '黄 鑫',
-  nameEn: 'Huang Xin',
+  name: 'Huang Xin',
   avatarSrc: `${import.meta.env.BASE_URL}avatar.jpg`,
-  avatarAlt: '黄鑫 头像',
+  avatarAlt: 'Portrait of Huang Xin',
   affiliation: [
     'M.Eng student · 2nd Year',
     'School of CSE',

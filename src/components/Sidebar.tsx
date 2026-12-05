@@ -8,7 +8,7 @@ type SidebarProps = {
 export function Sidebar({ mobileOpen, onToggleMobile }: SidebarProps) {
   return (
     <>
-      <header className="mobile-bar" aria-label="移动端导航">
+      <header className="mobile-bar" aria-label="Mobile navigation">
         <img
           className="mobile-avatar"
           src={profile.avatarSrc}
@@ -17,8 +17,7 @@ export function Sidebar({ mobileOpen, onToggleMobile }: SidebarProps) {
           height={48}
         />
         <div className="mobile-identity">
-          <strong>{profile.nameZh}</strong>
-          <span>{profile.nameEn}</span>
+          <strong>{profile.name}</strong>
         </div>
         <button
           type="button"
@@ -27,14 +26,14 @@ export function Sidebar({ mobileOpen, onToggleMobile }: SidebarProps) {
           aria-controls="site-sidebar"
           onClick={onToggleMobile}
         >
-          链接
+          Links
         </button>
       </header>
 
       <aside
         id="site-sidebar"
         className={`sidebar${mobileOpen ? ' is-open' : ''}`}
-        aria-label="个人资料与链接"
+        aria-label="Profile and links"
       >
         <div className="identity">
           <img
@@ -44,8 +43,7 @@ export function Sidebar({ mobileOpen, onToggleMobile }: SidebarProps) {
             width={250}
             height={250}
           />
-          <h1>{profile.nameZh}</h1>
-          <p className="name-en">{profile.nameEn}</p>
+          <h1>{profile.name}</h1>
           <p className="affiliation">
             {profile.affiliation.map((line, index) =>
               line.trim() === '' ? (

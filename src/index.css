@@ -88,23 +88,12 @@ aside.sidebar {
 }
 
 .identity h1 {
-  font-family: var(--font-name-zh);
-  font-size: 1.9rem;
-  font-weight: 1000;
-  letter-spacing: 0.05em;
-  line-height: 2.25;
-  margin: 0;
-  text-align: center;
-}
-
-.identity .name-en {
   font-family: var(--font-name-en);
-  font-size: 1.15rem;
-  font-weight: 500;
-  font-style: italic;
-  color: color-mix(in srgb, var(--ink) 85%, transparent);
-  margin-top: -0.7rem;
+  font-size: 1.9rem;
+  font-weight: 600;
   letter-spacing: 0.04em;
+  line-height: 1.35;
+  margin: 0;
   text-align: center;
 }
 
@@ -386,15 +375,8 @@ section {
   }
 
   .mobile-identity strong {
-    font-family: var(--font-name-zh);
-    letter-spacing: 0.08em;
-  }
-
-  .mobile-identity span {
     font-family: var(--font-name-en);
-    font-style: italic;
-    font-size: 0.9rem;
-    color: color-mix(in srgb, var(--ink) 70%, transparent);
+    letter-spacing: 0.04em;
   }
 
   .mobile-toggle {
@@ -431,8 +413,7 @@ section {
     display: none;
   }
 
-  aside.sidebar .identity h1,
-  aside.sidebar .identity .name-en {
+  aside.sidebar .identity h1 {
     display: none;
   }
 
